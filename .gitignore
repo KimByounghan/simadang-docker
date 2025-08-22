@@ -1,0 +1,25 @@
+# Python/Django
+__pycache__/
+*.py[cod]
+*.sqlite3
+db.sqlite3
+
+# Env/Secrets
+.env
+.env.*
+*.key
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+
+# Node/Front (향후 대비)
+node_modules/
+dist/
+
+# Backups (개발 DB 백업은 버전관리 제외)
+backups/*.sqlite3
